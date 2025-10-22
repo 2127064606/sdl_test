@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/vscode-workplace/c/sdl/build/cmake_install.cmake",
+		"C:/vscode-workplace/c/sdl/build/games/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

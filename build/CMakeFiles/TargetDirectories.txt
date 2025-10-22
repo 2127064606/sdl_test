@@ -1,0 +1,4 @@
+C:/vscode-workplace/c/sdl/build/CMakeFiles/MySDL3App.dir
+C:/vscode-workplace/c/sdl/build/CMakeFiles/ALL_BUILD.dir
+C:/vscode-workplace/c/sdl/build/CMakeFiles/ZERO_CHECK.dir
+C:/vscode-workplace/c/sdl/build/games/CMakeFiles/GameLib.dir

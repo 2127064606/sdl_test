@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/vscode-workplace/c/sdl/build",
+  "command": "C:\\MinGw\\mingw64\\bin\\g++.exe  @CMakeFiles/MySDL3App.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\MySDL3App.dir\\main.cpp.obj -c C:\\vscode-workplace\\c\\sdl\\main.cpp",
+  "file": "C:/vscode-workplace/c/sdl/main.cpp",
+  "output": "CMakeFiles/MySDL3App.dir/main.cpp.obj"
+}
+]
